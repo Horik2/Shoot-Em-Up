@@ -1,0 +1,32 @@
+body{
+        font-family: 'Press Start 2P', cursive;
+        background-color: black;
+}
+button
+{
+        font-family: 'Press Start 2P', cursive;
+}
+#scorediv
+{
+        position: fixed;
+        margin-top: 20px;
+        margin-left: 20px;
+        color:aqua;
+        font-size: larger;
+        user-select: none;
+        display: none;
+}
+.startscreen{
+        position: fixed;
+        inset: 0;
+        color: aqua;
+        flex: auto;
+        justify-content: center;
+        align-items: center;
+}
+#startcontent{
+        color: aqua;
+}
+#scoretext, #bigScoreEl, #startGameBtn{
+        user-select: none;
+}
